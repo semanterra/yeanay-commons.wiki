@@ -1,25 +1,5 @@
 ##Configuration
 
-### tsconfig.json
-
-Sample:
-
-```json
-{
-    "extends": "./node_modules/yeanay-commons/base/tsconfig.base",
-
-    "compilerOptions": {
-        "rootDir": ".",
-        "sourceRoot": ".",
-        "outDir": "./lib"
-    },
-    "include": [
-        "./src/**/*",
-        "./*"
-    ],
-    "exclude": ["./src/**/__tests__/*"]
-}
-```
 
 ### tslint.json
 
