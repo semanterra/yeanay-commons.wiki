@@ -1,4 +1,4 @@
-This project is for:
+This **yeanay-commons** project is for:
 
 * dependencies common to all yeanay-*, both client and server
 * high-level documentation
